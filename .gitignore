@@ -1,0 +1,10 @@
+.DS_Store
+/target
+.rustcanvas-publish.json
+.build/
+.swiftpm/
+android/.gradle/
+android/build/
+android/local.properties
+Package.resolved
+.cache/
